@@ -6,7 +6,7 @@
 
 **Đưa các MCP trên máy Windows của bạn tới ChatGPT, Claude và AI khác, qua đường hầm có khóa.**
 
-Phiên bản 1.0.0 · Windows 10/11 x64 · Giao diện tiếng Việt
+Phiên bản 1.0.0 · Windows 10/11 x64 · [Tải bộ cài](https://github.com/MaiNhanKiet/mcp-tunnel-manager/releases/latest)
 
 <img src="https://cdn.jsdelivr.net/gh/MaiNhanKiet/mcp-tunnel-manager@main/docs/images/tong-quan.png" width="860" alt="Trang Tổng quan khi Gateway và Tunnel đang chạy: bốn MCP kèm địa chỉ để sao chép">
 
@@ -35,8 +35,8 @@ Bạn chỉ cần bấm hai nút, phần đào hầm để Chũi lo:
 
 ## Cài đặt
 
-1. Chạy file `MCP Tunnel Manager_1.0.0_x64-setup.exe`. Nếu chưa có file này, xem [Dành cho người phát triển](#dành-cho-người-phát-triển) để tự build.
-2. Windows SmartScreen có thể cảnh báo vì bộ cài chưa có chữ ký số. Chỉ chọn **More info → Run anyway** khi bạn nhận file từ nguồn mình tin.
+1. Mở **[trang tải về](https://github.com/MaiNhanKiet/mcp-tunnel-manager/releases/latest)**, tải file có đuôi `_x64-setup.exe` ở mục **Assets**, rồi chạy file đó.
+2. Windows SmartScreen có thể cảnh báo vì bộ cài chưa có chữ ký số. Chỉ chọn **More info → Run anyway** khi bạn tải file từ đúng trang trên.
 3. Mở **MCP Tunnel Manager** từ Start Menu.
 
 Khi lên phiên bản mới, hãy thoát hẳn ứng dụng rồi chạy bộ cài mới. Cấu hình nằm riêng ở `%APPDATA%\com.mcptunnel.manager`.
