@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="src-tauri/icons/128x128@2x.png" width="128" alt="Chũi, chú chuột chũi đội mũ thợ mỏ, là biểu tượng của ứng dụng">
+<img src="https://cdn.jsdelivr.net/gh/MaiNhanKiet/mcp-tunnel-manager@main/src-tauri/icons/128x128@2x.png" width="128" alt="Chũi, chú chuột chũi đội mũ thợ mỏ, là biểu tượng của ứng dụng">
 
 # MCP Tunnel Manager
 
@@ -8,7 +8,7 @@
 
 Phiên bản 1.0.0 · Windows 10/11 x64 · Giao diện tiếng Việt
 
-<img src="docs/images/tong-quan.png" width="860" alt="Trang Tổng quan khi Gateway và Tunnel đang chạy: bốn MCP kèm địa chỉ để sao chép">
+<img src="https://cdn.jsdelivr.net/gh/MaiNhanKiet/mcp-tunnel-manager@main/docs/images/tong-quan.png" width="860" alt="Trang Tổng quan khi Gateway và Tunnel đang chạy: bốn MCP kèm địa chỉ để sao chép">
 
 </div>
 
@@ -23,7 +23,7 @@ MCP trên máy  →  Gateway  →  OAuth (bạn duyệt)  →  Tunnel (ngrok ho�
 Bạn chỉ cần bấm hai nút, phần đào hầm để Chũi lo:
 
 <div align="center">
-<img src="docs/images/dao-ham.gif" width="816" alt="Hoạt hình: bấm Chạy Gateway rồi Mở Tunnel, Chũi chui xuống đất và đào tới Gateway, OAuth, Internet">
+<img src="https://cdn.jsdelivr.net/gh/MaiNhanKiet/mcp-tunnel-manager@main/docs/images/dao-ham.gif" width="816" alt="Hoạt hình: bấm Chạy Gateway rồi Mở Tunnel, Chũi chui xuống đất và đào tới Gateway, OAuth, Internet">
 </div>
 
 - **Nhiều MCP, một tên miền.** Mỗi MCP có địa chỉ riêng dạng `https://<domain>/<slug>/mcp`.
@@ -49,7 +49,7 @@ Khi lên phiên bản mới, hãy thoát hẳn ứng dụng rồi chạy bộ c�
 
 Mở **Công cụ** và bấm **Cài tất cả còn thiếu**. Ứng dụng sẽ cài Node.js, Supergateway và chương trình Tunnel bạn chọn.
 
-<img src="docs/images/cong-cu.png" width="760" alt="Trang Công cụ liệt kê Node.js, Supergateway, ngrok và cloudflared">
+<img src="https://cdn.jsdelivr.net/gh/MaiNhanKiet/mcp-tunnel-manager@main/docs/images/cong-cu.png" width="760" alt="Trang Công cụ liệt kê Node.js, Supergateway, ngrok và cloudflared">
 
 ### 2. Chọn đường ra Internet
 
@@ -62,13 +62,13 @@ Mở **Cài đặt → Tunnel & bảo mật** và chọn một trong hai:
 | Domain | Không bắt buộc nhập | Bắt buộc |
 | Việc phải làm thêm | Không | Tạo route HTTP tới `127.0.0.1:8001` trên Cloudflare Dashboard ([hướng dẫn](docs/chi-tiet-ky-thuat.md#cloudflare-tunnel)) |
 
-<img src="docs/images/cai-dat.png" width="760" alt="Trang Cài đặt: chọn ngrok hoặc Cloudflare, bật OAuth, nhập Authtoken và domain">
+<img src="https://cdn.jsdelivr.net/gh/MaiNhanKiet/mcp-tunnel-manager@main/docs/images/cai-dat.png" width="760" alt="Trang Cài đặt: chọn ngrok hoặc Cloudflare, bật OAuth, nhập Authtoken và domain">
 
 ### 3. Thêm MCP
 
 Mở **MCP Servers**, bấm **Thêm MCP** để nhập tay hoặc **Tìm trong Kho** để cài gói có sẵn. Bấm **Kiểm tra** để chắc MCP chạy được, rồi gạt công tắc để bật.
 
-<img src="docs/images/mcp-servers.png" width="760" alt="Trang MCP Servers: danh sách MCP, công tắc bật tắt và chi tiết của Filesystem">
+<img src="https://cdn.jsdelivr.net/gh/MaiNhanKiet/mcp-tunnel-manager@main/docs/images/mcp-servers.png" width="760" alt="Trang MCP Servers: danh sách MCP, công tắc bật tắt và chi tiết của Filesystem">
 
 Vài ví dụ để nhập tay:
 
@@ -92,12 +92,12 @@ Về **Tổng quan**, bấm **Chạy Gateway**. Khi Gateway chạy xong, bấm *
 3. Trình duyệt sẽ mở một trang có mã 4 số. Chỉ bấm **Cho phép** khi mã đó trùng với mã trong MCP Tunnel Manager.
 
 <div align="center">
-<img src="docs/images/cho-phep-ai.png" width="400" alt="Hộp thoại Yêu cầu truy cập MCP từ ChatGPT, có mã 4 số và hai nút Từ chối, Cho phép">
+<img src="https://cdn.jsdelivr.net/gh/MaiNhanKiet/mcp-tunnel-manager@main/docs/images/cho-phep-ai.png" width="400" alt="Hộp thoại Yêu cầu truy cập MCP từ ChatGPT, có mã 4 số và hai nút Từ chối, Cho phép">
 </div>
 
 **Cài đặt → Kết nối AI** có sẵn thông tin cần điền. Đây cũng là nơi thu hồi quyền của từng ứng dụng.
 
-<img src="docs/images/ket-noi-ai.png" width="760" alt="Thẻ Kết nối ứng dụng AI và danh sách Phiên đã cấp quyền">
+<img src="https://cdn.jsdelivr.net/gh/MaiNhanKiet/mcp-tunnel-manager@main/docs/images/ket-noi-ai.png" width="760" alt="Thẻ Kết nối ứng dụng AI và danh sách Phiên đã cấp quyền">
 
 > Ứng dụng AI phải cho phép thêm MCP từ xa. Tính năng này có thể tùy gói tài khoản và cài đặt của nhà cung cấp.
 
@@ -107,23 +107,23 @@ Về **Tổng quan**, bấm **Chạy Gateway**. Khi Gateway chạy xong, bấm *
 
 Tìm, cài, cập nhật, quay lại phiên bản cũ và sao lưu MCP ở một nơi. Kho lấy dữ liệu từ danh mục công khai, nên hãy xem kỹ nguồn trước khi cài.
 
-<img src="docs/images/kho-mcp.png" width="760" alt="Kho MCP, tab Đã cài, liệt kê sáu MCP">
+<img src="https://cdn.jsdelivr.net/gh/MaiNhanKiet/mcp-tunnel-manager@main/docs/images/kho-mcp.png" width="760" alt="Kho MCP, tab Đã cài, liệt kê sáu MCP">
 
 ### Điều khiển nhanh ở khay hệ thống
 
 Bấm **X** chỉ ẩn cửa sổ, Gateway và Tunnel vẫn chạy. Nhấp chuột phải vào biểu tượng Chũi cạnh đồng hồ để chạy, dừng hoặc chép địa chỉ. Muốn tắt hẳn, chọn **Thoát hoàn toàn**.
 
 <div align="center">
-<img src="docs/images/khay-toi.png" width="280" alt="Bảng khay hệ thống giao diện tối khi hầm đã thông">
+<img src="https://cdn.jsdelivr.net/gh/MaiNhanKiet/mcp-tunnel-manager@main/docs/images/khay-toi.png" width="280" alt="Bảng khay hệ thống giao diện tối khi hầm đã thông">
 &nbsp;&nbsp;
-<img src="docs/images/khay-sang.png" width="280" alt="Bảng khay hệ thống giao diện sáng khi Chũi đang ngủ">
+<img src="https://cdn.jsdelivr.net/gh/MaiNhanKiet/mcp-tunnel-manager@main/docs/images/khay-sang.png" width="280" alt="Bảng khay hệ thống giao diện sáng khi Chũi đang ngủ">
 </div>
 
 ### Giới hạn thư mục
 
 Trong **MCP Servers**, mở một MCP kiểu STDIO rồi bấm **Thư mục** để chọn những thư mục AI được đụng tới. Mặc định là chỉ đọc.
 
-<img src="docs/images/gioi-han-thu-muc.png" width="560" alt="Hộp thoại Giới hạn thư mục với hai thư mục được phép và tùy chọn Chỉ đọc">
+<img src="https://cdn.jsdelivr.net/gh/MaiNhanKiet/mcp-tunnel-manager@main/docs/images/gioi-han-thu-muc.png" width="560" alt="Hộp thoại Giới hạn thư mục với hai thư mục được phép và tùy chọn Chỉ đọc">
 
 - Khi bật giới hạn, MCP gốc được thay bằng bộ công cụ file có sẵn của ứng dụng. Bộ này chỉ đọc và ghi file văn bản UTF-8 tối đa 1 MiB, không mở được Word, Excel, PDF hay ảnh.
 - Lưu xong, hãy kiểm tra và bật lại MCP, chạy Gateway, rồi làm mới danh sách công cụ trong ứng dụng AI.
@@ -132,7 +132,7 @@ Trong **MCP Servers**, mở một MCP kiểu STDIO rồi bấm **Thư mục** đ
 
 Đổi bằng nút mặt trời hoặc mặt trăng ở góc dưới bên trái.
 
-<img src="docs/images/tong-quan-sang.png" width="760" alt="Trang Tổng quan ở giao diện sáng">
+<img src="https://cdn.jsdelivr.net/gh/MaiNhanKiet/mcp-tunnel-manager@main/docs/images/tong-quan-sang.png" width="760" alt="Trang Tổng quan ở giao diện sáng">
 
 ## Dùng cho an toàn
 
