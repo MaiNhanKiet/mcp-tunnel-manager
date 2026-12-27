@@ -1,0 +1,17 @@
+{
+  "port": 8000,
+  "host": "127.0.0.1",
+  "outputTransport": "streamableHttp",
+  "mcpServers": {
+    "solidcraft": {
+      "command": "solidcraft-cli",
+      "args": ["mcp", "--connect", "127.0.0.1:27878"],
+      "outputTransport": "streamableHttp"
+    },
+    "another-local-mcp": {
+      "url": "http://127.0.0.1:9001/mcp",
+      "type": "http",
+      "outputTransport": "streamableHttp"
+    }
+  }
+}

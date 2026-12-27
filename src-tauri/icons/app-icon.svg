@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 200 200"><!-- Chui, the app mascot. The 16-32px sizes in icon.ico use a simplified face, so do not regenerate them from this file. --><defs><clipPath id="r"><rect width="200" height="200" rx="46"/></clipPath></defs><g clip-path="url(#r)"><rect width="200" height="200" fill="#ffd45c"/>
+ <path d="M31 214C25 128 44 62 100 62s75 66 69 152z" fill="#a288b4"/>
+ <path d="M31 214c-3-34-2-66 8-94 2 36 9 68 26 94z" fill="#8a6f9e" opacity=".45"/><ellipse cx="51" cy="128" rx="11" ry="7.5" fill="#ff9db0" opacity=".85"/><ellipse cx="149" cy="128" rx="11" ry="7.5" fill="#ff9db0" opacity=".85"/>
+ <ellipse cx="100" cy="133" rx="34" ry="25" fill="#f6eaf4"/>
+ <path d="M95.5 138h9v7q0 2-2 2h-5q-2 0-2-2z" fill="#fff"/><path d="M85 135q7.5 8 15 1 7.5 7 15-1" fill="none" stroke="#38293f" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+ <ellipse cx="100" cy="118" rx="16.5" ry="12.5" fill="#f27d95"/>
+ <ellipse cx="95" cy="114" rx="5.5" ry="3.4" fill="#fff" opacity=".8"/>
+ <circle cx="65" cy="107" r="9" fill="#38293f"/><circle cx="68" cy="103.5" r="3.2" fill="#fff"/><circle cx="135" cy="107" r="9" fill="#38293f"/><circle cx="138" cy="103.5" r="3.2" fill="#fff"/>
+ <path d="M42 84C42 36 68 20 100 20s58 16 58 64z" fill="#3ccb8c"/>
+ <path d="M56 70c1-22 10-34 25-39" fill="none" stroke="#8df0bf" stroke-width="7" stroke-linecap="round"/>
+ <rect x="28" y="77" width="144" height="16" rx="8" fill="#1f9c66"/>
+ <circle cx="100" cy="51" r="19" fill="#1f9c66"/><circle cx="100" cy="51" r="14" fill="#ffe07a"/>
+ <circle cx="95.5" cy="46.5" r="4.5" fill="#fff"/><path d="M0 178q14-10 30-5 16-8 34 0 18-6 36 0 18-6 36 0 18-8 34 0 16-5 30 5v22H0z" fill="#b98a62"/><g transform="translate(48 180)"><ellipse rx="20" ry="15" fill="#ff9db0"/><ellipse cx="-10.5" cy="9" rx="5.4" ry="7.6" fill="#ff9db0"/><ellipse cx="0" cy="9" rx="5.4" ry="7.6" fill="#ff9db0"/><ellipse cx="10.5" cy="9" rx="5.4" ry="7.6" fill="#ff9db0"/><path d="M-5.2 7v7M5.2 7v7" stroke="#f27d95" stroke-width="2.6" stroke-linecap="round"/></g><g transform="translate(152 180)"><ellipse rx="20" ry="15" fill="#ff9db0"/><ellipse cx="-10.5" cy="9" rx="5.4" ry="7.6" fill="#ff9db0"/><ellipse cx="0" cy="9" rx="5.4" ry="7.6" fill="#ff9db0"/><ellipse cx="10.5" cy="9" rx="5.4" ry="7.6" fill="#ff9db0"/><path d="M-5.2 7v7M5.2 7v7" stroke="#f27d95" stroke-width="2.6" stroke-linecap="round"/></g></g></svg>

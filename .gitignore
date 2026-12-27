@@ -1,0 +1,36 @@
+# Thư viện và file dựng app (tạo lại được bằng npm install / tauri build)
+node_modules/
+dist/
+target/
+src-tauri/gen/schemas/
+*.tsbuildinfo
+
+# Bộ cài và file nén
+*.exe
+*.msi
+*.zip
+
+# Nhật ký và dữ liệu lúc chạy
+logs/
+*.log
+runtime/
+
+# Thông tin bí mật: không bao giờ đưa lên git
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+
+# Bản sao lưu thủ công
+.backup-*/
+.build-ui-*/
+
+# Hệ điều hành và trình soạn thảo
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
+*.swp
